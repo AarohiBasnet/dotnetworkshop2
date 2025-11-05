@@ -1,19 +1,48 @@
 ﻿using System;
+using System.Threading.Tasks;
 
-class Program
-{ //task 1
-    static void Main(string[] args)
-    {
-        // Declare variable to store name
-        string userName = "Aarohi";
+//internal class Program
 
-        // Declare variable to store lucky number
-        int luckyNumber = 7;
+//{ //TASK 1
+//    static void Main(string[] args)
+//    {
+//        // Declare variable to store name
+//        string userName = "Aarohi";
 
-        // Print using string interpolation
-        Console.WriteLine($"Hello, {userName}! Your lucky number is {luckyNumber}.");
-    }
-}
+//        // Declare variable to store lucky number
+//        int luckyNumber = 7;
 
+//        // Print using string interpolation
+//        Console.WriteLine($"Hello, {userName}! Your lucky number is {luckyNumber}.");
+//    }
+
+// TASK 2
+//    class Circle
+//{
+
+//    public const double PI = 3.14;
+//    public static double CalculateArea(double radius)
+//    {
+//        return PI * radius * radius;
+//    }
+//    public static double CalculatePerimeter(double radius)
+//    {
+//        return 2 * PI * radius;
+//    }
+//}
+
+//internal class Program
+//{
+//    static void Main(string[] args)
+//    {
+
+//        Console.WriteLine("--- Task 2: Constants ---");
+
+
+//        double radius = 5;
+//        Console.WriteLine($"Area of circle: {Circle.CalculateArea(radius)}");
+//        Console.WriteLine($"Perimeter of circle: {Circle.CalculatePerimeter(radius)}");
+//    }
+//}
 
 
